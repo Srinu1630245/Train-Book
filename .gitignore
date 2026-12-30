@@ -1,0 +1,7 @@
+target/
+.terraform/
+**/.terraform/
+*.tfstate
+*.tfstate.*
+.idea/
+.vscode/
